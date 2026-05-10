@@ -1,0 +1,41 @@
+<div class="sentiment-panel">
+  <div class="panel-header">Sentimento do Mercado</div>
+
+  <div class="sentiment-grid">
+    <div class="sentiment-card">
+      <span class="title"> Fear & Greed </span>
+
+      <h2 class="positive">
+        {{ fearGreed }}
+      </h2>
+    </div>
+
+    <div class="sentiment-card">
+      <span class="title"> Compradores </span>
+
+      <h2 class="positive">{{ compradores }}%</h2>
+    </div>
+
+    <div class="sentiment-card">
+      <span class="title"> Vendedores </span>
+
+      <h2 class="negative">{{ vendedores }}%</h2>
+    </div>
+
+    <div class="sentiment-card">
+      <span class="title"> Volatilidade </span>
+
+      <h2>
+        {{ volatilidade }}
+      </h2>
+    </div>
+
+    <div class="sentiment-card">
+      <span class="title"> Tendência </span>
+
+      <h2 [class.positive]="tendencia === 'Bullish'" [class.negative]="tendencia === 'Bearish'">
+        {{ tendencia }}
+      </h2>
+    </div>
+  </div>
+</div>

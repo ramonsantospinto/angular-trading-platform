@@ -1,0 +1,36 @@
+<div class="calendar-panel">
+  <div class="panel-header">Calendário Econômico</div>
+
+  <div class="calendar-header">
+    <span>Horário</span>
+
+    <span>País</span>
+
+    <span>Evento</span>
+
+    <span>Impacto</span>
+  </div>
+
+  <div class="calendar-row" *ngFor="let evento of eventos">
+    <span>
+      {{ evento.horario }}
+    </span>
+
+    <span>
+      {{ evento.pais }}
+    </span>
+
+    <span>
+      {{ evento.evento }}
+    </span>
+
+    <span
+      class="impact"
+      [class.high]="evento.impacto === 'alto'"
+      [class.medium]="evento.impacto === 'medio'"
+      [class.low]="evento.impacto === 'baixo'"
+    >
+      {{ evento.impacto }}
+    </span>
+  </div>
+</div>

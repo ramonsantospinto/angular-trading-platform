@@ -1,0 +1,27 @@
+<div class="watchlist">
+  <div class="watchlist-header">
+    <span>Ativo</span>
+
+    <span>Preço</span>
+
+    <span>Variação</span>
+  </div>
+
+  <div class="watchlist-row" *ngFor="let ativo of ativos">
+    <span class="symbol">
+      {{ ativo.nome }}
+    </span>
+
+    <span>
+      {{ ativo.preco }}
+    </span>
+
+    <span
+      class="variation"
+      [class.positive]="ativo.variacao >= 0"
+      [class.negative]="ativo.variacao < 0"
+    >
+      {{ ativo.variacao }}%
+    </span>
+  </div>
+</div>

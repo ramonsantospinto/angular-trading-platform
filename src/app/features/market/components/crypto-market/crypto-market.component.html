@@ -1,0 +1,45 @@
+<div class="crypto-panel">
+  <div class="panel-header">Mercado Cripto</div>
+
+  <div class="crypto-stats">
+    <div class="stat-card">
+      <span>Dominância BTC</span>
+
+      <h2>{{ btcDominancia }}%</h2>
+    </div>
+
+    <div class="stat-card">
+      <span>Volume 24h</span>
+
+      <h2>$ {{ volume24h }}B</h2>
+    </div>
+  </div>
+
+  <div class="crypto-table">
+    <div class="table-header">
+      <span>Ativo</span>
+
+      <span>Preço</span>
+
+      <span>Market Cap</span>
+
+      <span>Variação</span>
+    </div>
+
+    <div class="table-row" *ngFor="let crypto of cryptos">
+      <span class="symbol">
+        {{ crypto.nome }}
+      </span>
+
+      <span> $ {{ crypto.preco }} </span>
+
+      <span>
+        {{ crypto.marketCap }}
+      </span>
+
+      <span [class.positive]="crypto.variacao >= 0" [class.negative]="crypto.variacao < 0">
+        {{ crypto.variacao }}%
+      </span>
+    </div>
+  </div>
+</div>

@@ -1,59 +1,314 @@
-# AngularTradingPlatform
+# 📈 TradeVision — Financial Trading Platform
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.10.
+Sistema frontend desenvolvido em Angular inspirado em plataformas profissionais de mercado financeiro como:
 
-## Development server
+- TradingView
+- Bloomberg Terminal
+- XP Investimentos
+- Toro Investimentos
+- Profit Pro
 
-To start a local development server, run:
+O projeto foi construído com foco em:
+
+✅ Arquitetura moderna Angular  
+✅ Componentização escalável  
+✅ UX profissional  
+✅ Dashboard institucional  
+✅ Estrutura enterprise frontend  
+✅ Responsividade  
+✅ Visual premium
+
+---
+
+# 🖼️ Preview do Projeto
+
+## Dashboard
+
+![Dashboard](https://i.ibb.co/7xGhPyY4/1.jpg)
+
+---
+
+## Trading Workspace
+
+![Trading Workspace](https://i.ibb.co/5hc6CY9W/2.jpg)
+
+---
+
+## Market Analytics
+
+![Market Analytics](https://i.ibb.co/x87R8Y5D/3.jpg)
+
+---
+
+# 🚀 Tecnologias Utilizadas
+
+## Frontend
+
+- Angular 20
+- TypeScript
+- SCSS
+- Angular Router
+- Standalone Components
+
+## Visualização Financeira
+
+- lightweight-charts
+- Skeleton Loading
+- Responsive Dashboard UI
+
+---
+
+# 🏗️ Arquitetura do Projeto
+
+```bash
+src/app
+│
+├── core/
+│   ├── layout/
+│   │   ├── shell/
+│   │   ├── sidebar/
+│   │   └── topbar/
+│   │
+│   ├── services/
+│   ├── guards/
+│   └── interceptors/
+│
+├── features/
+│   ├── dashboard/
+│   └── market/
+│       ├── components/
+│       │   ├── crypto-market/
+│       │   ├── economic-calendar/
+│       │   ├── market-heatmap/
+│       │   ├── market-news/
+│       │   ├── market-pulse/
+│       │   ├── market-scanner/
+│       │   ├── market-sentiment/
+│       │   ├── portfolio-analytics/
+│       │   ├── trader-performance/
+│       │   └── watchlist/
+│       │
+│       ├── trading-chart/
+│       └── trading-page/
+│
+└── shared/
+    ├── ui/
+    ├── models/
+    ├── helpers/
+    └── pipes/
+```
+
+---
+
+# 📊 Funcionalidades
+
+## ✅ Dashboard
+
+Painel institucional contendo:
+
+- Patrimônio Total
+- Rentabilidade Mensal
+- Tabela de ativos
+- Sidebar dinâmica
+- Layout responsivo
+
+---
+
+## ✅ Mercado Financeiro
+
+### 📈 Trading Chart
+
+- Candlestick Chart
+- Realtime fake candles
+- Estilo TradingView
+
+### 📊 Market Pulse
+
+- IBOV
+- NASDAQ
+- BTC
+- Volume financeiro
+- Ativos em alta/baixa
+
+### 🔥 Heatmap Financeiro
+
+- Visualização de ativos
+- Cores dinâmicas
+- Performance percentual
+
+### 📰 Notícias do Mercado
+
+- Feed financeiro
+- Indicadores visuais
+
+### 📅 Calendário Econômico
+
+- Payroll
+- IPCA
+- FED
+- COPOM
+
+### 🧠 Sentimento do Mercado
+
+- Fear & Greed
+- Tendência
+- Volatilidade
+- Compradores vs vendedores
+
+### 📡 Scanner de Ativos
+
+- Volume
+- Rompimentos
+- Sinais de compra
+
+### 💰 Painel de Criptomoedas
+
+- Market tracking
+- Visual institucional
+
+### 📈 Performance do Trader
+
+- Drawdown
+- Win Rate
+- Profit Factor
+- Trades positivos/negativos
+
+---
+
+# 🎨 Design System
+
+## Tema Dark Institucional
+
+Interface inspirada em:
+
+- Bloomberg
+- Toro
+- Profit
+- TradingView
+
+### Características
+
+- Dark UI
+- Glass cards
+- Neon accents
+- Grid responsivo
+- Hover interactions
+- Loading Skeletons
+
+---
+
+# ⚡ Loading Skeletons
+
+O projeto utiliza:
+
+- Skeleton shimmer loading
+- Renderização progressiva
+- UX profissional
+
+---
+
+# 📱 Responsividade
+
+O dashboard foi desenvolvido para:
+
+✅ Desktop  
+✅ Notebook  
+✅ Tablets
+
+---
+
+# 🚀 Como Rodar o Projeto
+
+## 1️⃣ Clonar repositório
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+---
+
+## 2️⃣ Entrar na pasta
+
+```bash
+cd angular-trading-platform
+```
+
+---
+
+## 3️⃣ Instalar dependências
+
+```bash
+npm install
+```
+
+---
+
+## 4️⃣ Rodar projeto
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 5️⃣ Abrir navegador
 
 ```bash
-ng generate component component-name
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
+
+# 📦 Dependências Importantes
+
+## lightweight-charts
 
 ```bash
-ng generate --help
+npm install lightweight-charts
 ```
 
-## Building
+---
 
-To build the project run:
+# 🧩 Estrutura Angular Utilizada
 
-```bash
-ng build
-```
+O projeto utiliza:
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+- Standalone Components
+- Angular Router
+- Shared UI Components
+- Feature Based Architecture
+- Reusable Components
+- Enterprise Folder Structure
 
-## Running unit tests
+---
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+# 📌 Objetivo do Projeto
 
-```bash
-ng test
-```
+O objetivo deste projeto foi construir uma plataforma frontend moderna de trading e visualização financeira com foco em:
 
-## Running end-to-end tests
+- Arquitetura escalável
+- UI institucional
+- Componentização avançada
+- Experiência visual premium
 
-For end-to-end (e2e) testing, run:
+---
 
-```bash
-ng e2e
-```
+# 🔮 Próximas Melhorias
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+- Integração com API real
+- WebSocket realtime
+- Autenticação JWT
+- Ordens de compra/venda
+- Lazy Loading
+- Estado global
+- Backend Node.js
+- Docker
+- Deploy Cloud
 
-## Additional Resources
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+# 👨‍💻 Desenvolvedor
+
+## Ramon Santos
+
+Desenvolvedor Flutter Sênior

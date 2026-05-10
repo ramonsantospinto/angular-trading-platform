@@ -1,0 +1,36 @@
+<div class="trader-performance-panel">
+  <div class="panel-header">Performance do Trader (Diário)</div>
+
+  <div class="metrics-grid">
+    <div class="main-stats">
+      <div class="stat-card">
+        <span class="label">Win Rate</span>
+        <span class="value positive">72%</span>
+      </div>
+
+      <div class="stat-card">
+        <span class="label">Profit Factor</span>
+        <span class="value positive">2.4</span>
+      </div>
+
+      <div class="stat-card pnl-card">
+        <span class="label">PnL Diário</span>
+        <span class="value positive">
+          {{ pnlDiario | currency: 'BRL' : 'symbol' : '1.2-2' }}
+        </span>
+      </div>
+    </div>
+
+    <div class="trade-counts">
+      <div class="stat-card small">
+        <span class="label">Trades Positivos</span>
+        <span class="value positive">48</span>
+      </div>
+
+      <div class="stat-card small negative-card">
+        <span class="label">Trades Negativos</span>
+        <span class="value negative">19</span>
+      </div>
+    </div>
+  </div>
+</div>

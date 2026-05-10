@@ -1,0 +1,40 @@
+<div class="scanner-panel">
+  <div class="panel-header">Scanner de Ativos</div>
+
+  <div class="scanner-header">
+    <span>Ativo</span>
+
+    <span>Sinal</span>
+
+    <span>Volume</span>
+
+    <span>Volatilidade</span>
+
+    <span>Tendência</span>
+  </div>
+
+  <div class="scanner-row" *ngFor="let item of ativos">
+    <span class="symbol">
+      {{ item.ativo }}
+    </span>
+
+    <span>
+      {{ item.sinal }}
+    </span>
+
+    <span>
+      {{ item.volume }}
+    </span>
+
+    <span>
+      {{ item.volatilidade }}
+    </span>
+
+    <span
+      [class.positive]="item.tendencia === 'Bullish'"
+      [class.negative]="item.tendencia === 'Bearish'"
+    >
+      {{ item.tendencia }}
+    </span>
+  </div>
+</div>

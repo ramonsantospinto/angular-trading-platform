@@ -1,0 +1,92 @@
+.crypto-panel {
+  background: #101826;
+
+  border: 1px solid #1f2d3d;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+}
+
+.panel-header {
+  padding: 18px 20px;
+
+  background: #162233;
+
+  border-bottom: 1px solid #1f2d3d;
+
+  font-weight: bold;
+}
+
+.crypto-stats {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 16px;
+
+  padding: 20px;
+}
+
+.stat-card {
+  background: #132238;
+
+  border-radius: 16px;
+
+  padding: 20px;
+}
+
+.stat-card span {
+  color: #8fa3bf;
+
+  font-size: 14px;
+}
+
+.stat-card h2 {
+  margin-top: 10px;
+
+  font-size: 28px;
+
+  font-weight: bold;
+}
+
+.crypto-table {
+  padding-bottom: 10px;
+}
+
+.table-header,
+.table-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+
+  padding: 16px 20px;
+}
+
+.table-header {
+  font-weight: bold;
+
+  border-top: 1px solid #1f2d3d;
+
+  border-bottom: 1px solid #1f2d3d;
+}
+
+.table-row {
+  border-bottom: 1px solid #1f2d3d;
+}
+
+.symbol {
+  font-weight: 600;
+}
+
+.positive {
+  color: #00e676;
+
+  font-weight: bold;
+}
+
+.negative {
+  color: #ff5252;
+
+  font-weight: bold;
+}

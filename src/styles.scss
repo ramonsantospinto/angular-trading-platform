@@ -1,1 +1,59 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: var(--bg-primary);
+
+  color: var(--text-primary);
+
+  transition: 0.3s;
+
+  overflow-x: hidden;
+}
+
+// Dark Tema
+
+:root {
+  --bg-primary: #081121;
+
+  --bg-secondary: #101826;
+
+  --bg-hover: #132238;
+
+  --border-color: #1f2d3d;
+
+  --text-primary: #ffffff;
+
+  --text-secondary: #8fa3bf;
+
+  --positive: #00e676;
+
+  --negative: #ff5252;
+}
+
+// Light Tema
+
+body[data-theme='light'] {
+  --bg-primary: #f5f7fb;
+
+  --bg-secondary: #ffffff;
+
+  --bg-hover: #eef2f7;
+
+  --border-color: #dce3ed;
+
+  --text-primary: #081121;
+
+  --text-secondary: #5c6b80;
+
+  --positive: #00a651;
+
+  --negative: #e53935;
+}

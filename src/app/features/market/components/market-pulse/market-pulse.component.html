@@ -1,0 +1,41 @@
+<div class="pulse-grid">
+  <div class="pulse-card" *ngFor="let item of indicadores">
+    <span class="title">
+      {{ item.nome }}
+    </span>
+
+    <h2>
+      {{ item.valor }}
+    </h2>
+
+    <span
+      class="variation"
+      [class.positive]="item.variacao >= 0"
+      [class.negative]="item.variacao < 0"
+    >
+      {{ item.variacao }}%
+    </span>
+  </div>
+
+  <div class="pulse-card">
+    <span class="title"> Volume Financeiro </span>
+
+    <h2>R$ {{ volumeFinanceiro }}B</h2>
+  </div>
+
+  <div class="pulse-card">
+    <span class="title"> Ativos em Alta </span>
+
+    <h2 class="positive">
+      {{ ativosAlta }}
+    </h2>
+  </div>
+
+  <div class="pulse-card">
+    <span class="title"> Ativos em Baixa </span>
+
+    <h2 class="negative">
+      {{ ativosBaixa }}
+    </h2>
+  </div>
+</div>

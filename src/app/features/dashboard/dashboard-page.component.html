@@ -1,0 +1,36 @@
+<div class="dashboard">
+  <div class="cards">
+    <div class="card">
+      <span>Patrimônio Total</span>
+
+      <h2>
+        R$
+        {{ patrimonioTotal.toLocaleString('pt-BR') }}
+      </h2>
+    </div>
+
+    <div class="card profit">
+      <span>Rentabilidade Mensal</span>
+
+      <h2>{{ rentabilidadeMensal }}%</h2>
+    </div>
+  </div>
+
+  <div class="market-table">
+    <div class="table-header">
+      <span>Ativo</span>
+      <span>Último Preço</span>
+      <span>Variação</span>
+    </div>
+
+    <div class="table-row" *ngFor="let ativo of ativos">
+      <span>{{ ativo.nome }}</span>
+
+      <span>{{ ativo.preco }}</span>
+
+      <span class="positive">
+        {{ ativo.variacao }}
+      </span>
+    </div>
+  </div>
+</div>

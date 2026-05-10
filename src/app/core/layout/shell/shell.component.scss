@@ -1,0 +1,25 @@
+.layout {
+  display: flex;
+
+  min-height: 100vh;
+
+  background: #081120;
+}
+
+.content-area {
+  flex: 1;
+
+  display: flex;
+
+  flex-direction: column;
+
+  overflow: hidden;
+}
+
+.page {
+  flex: 1;
+
+  padding: 20px;
+
+  overflow-y: auto;
+}

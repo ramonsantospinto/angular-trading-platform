@@ -1,0 +1,16 @@
+<div class="news-panel">
+  <div class="panel-header">Notícias do Mercado</div>
+
+  <div class="news-item" *ngFor="let noticia of noticias">
+    <div
+      class="impact-dot"
+      [class.positive]="noticia.impacto === 'positivo'"
+      [class.negative]="noticia.impacto === 'negativo'"
+      [class.neutral]="noticia.impacto === 'neutro'"
+    ></div>
+
+    <span>
+      {{ noticia.titulo }}
+    </span>
+  </div>
+</div>

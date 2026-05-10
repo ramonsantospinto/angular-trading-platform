@@ -1,0 +1,17 @@
+<div class="heatmap">
+  <div
+    class="heat-card"
+    *ngFor="let ativo of ativos"
+    [class.large]="ativo.tamanho === 'large'"
+    [class.medium]="ativo.tamanho === 'medium'"
+    [class.small]="ativo.tamanho === 'small'"
+    [class.positive]="ativo.variacao >= 0"
+    [class.negative]="ativo.variacao < 0"
+  >
+    <span class="symbol">
+      {{ ativo.nome }}
+    </span>
+
+    <span class="variation"> {{ ativo.variacao }}% </span>
+  </div>
+</div>

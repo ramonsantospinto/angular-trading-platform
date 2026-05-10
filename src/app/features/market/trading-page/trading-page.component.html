@@ -1,0 +1,34 @@
+<div class="trading-container">
+  <div class="dashboard-grid">
+    <div class="stats-row">
+      <app-portfolio-analytics></app-portfolio-analytics>
+      <app-trader-performance></app-trader-performance>
+      <app-market-sentiment></app-market-sentiment>
+    </div>
+
+    <section class="main-chart">
+      <app-trading-chart></app-trading-chart>
+    </section>
+
+    <aside class="market-sidebar">
+      <app-watchlist></app-watchlist>
+      <app-market-scanner></app-market-scanner>
+      <app-crypto-market></app-crypto-market>
+    </aside>
+
+    <div class="bottom-content">
+      <section class="info-card">
+        <app-economic-calendar></app-economic-calendar>
+      </section>
+      <section class="info-card">
+        <app-market-news></app-market-news>
+      </section>
+      <section class="info-card full-width">
+        <app-market-pulse></app-market-pulse>
+      </section>
+      <section class="info-card full-width">
+        <app-market-heatmap></app-market-heatmap>
+      </section>
+    </div>
+  </div>
+</div>

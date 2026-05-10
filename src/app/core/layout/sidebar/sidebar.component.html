@@ -1,0 +1,16 @@
+<div class="menu-list">
+  <a
+    class="menu-item"
+    *ngFor="let menu of menus"
+    [routerLink]="menu.route"
+    routerLinkActive="active-link"
+  >
+    <span class="icon">
+      {{ menu.icon }}
+    </span>
+
+    <span class="label" *ngIf="!isCollapsed">
+      {{ menu.label }}
+    </span>
+  </a>
+</div>

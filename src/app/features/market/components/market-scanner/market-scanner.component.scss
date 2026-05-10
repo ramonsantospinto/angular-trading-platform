@@ -1,0 +1,67 @@
+.scanner-panel {
+  background: #101826;
+
+  border: 1px solid #1f2d3d;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+}
+
+.panel-header {
+  padding: 18px 20px;
+
+  background: #162233;
+
+  border-bottom: 1px solid #1f2d3d;
+
+  font-weight: bold;
+}
+
+.scanner-header,
+.scanner-row {
+  display: grid;
+
+  grid-template-columns:
+    120px
+    1fr
+    120px
+    140px
+    120px;
+
+  padding: 18px 20px;
+
+  align-items: center;
+}
+
+.scanner-header {
+  font-weight: bold;
+
+  border-bottom: 1px solid #1f2d3d;
+}
+
+.scanner-row {
+  border-bottom: 1px solid #1f2d3d;
+
+  transition: 0.2s;
+}
+
+.scanner-row:hover {
+  background: #132238;
+}
+
+.symbol {
+  font-weight: bold;
+}
+
+.positive {
+  color: #00e676;
+
+  font-weight: bold;
+}
+
+.negative {
+  color: #ff5252;
+
+  font-weight: bold;
+}

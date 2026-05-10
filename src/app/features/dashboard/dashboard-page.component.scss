@@ -1,0 +1,86 @@
+.dashboard {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 24px;
+}
+
+.cards {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 24px;
+}
+
+.card {
+  background: #101826;
+
+  border: 1px solid #1f2d3d;
+
+  border-radius: 18px;
+
+  padding: 24px;
+
+  min-height: 160px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+.card span {
+  color: #8fa3bf;
+
+  margin-bottom: 14px;
+
+  font-size: 14px;
+}
+
+.card h2 {
+  font-size: 42px;
+
+  font-weight: bold;
+}
+
+.profit {
+  background: #0f5132;
+}
+
+.market-table {
+  background: #101826;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  border: 1px solid #1f2d3d;
+}
+
+.table-header,
+.table-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr 1fr;
+
+  padding: 20px 24px;
+}
+
+.table-header {
+  background: #162233;
+
+  font-weight: bold;
+}
+
+.table-row {
+  border-top: 1px solid #1f2d3d;
+}
+
+.positive {
+  color: #00e676;
+
+  font-weight: 600;
+}

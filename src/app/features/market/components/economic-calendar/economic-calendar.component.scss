@@ -1,0 +1,68 @@
+.calendar-panel {
+  background: #101826;
+
+  border: 1px solid #1f2d3d;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+}
+
+.panel-header {
+  padding: 18px 20px;
+
+  background: #162233;
+
+  border-bottom: 1px solid #1f2d3d;
+
+  font-weight: bold;
+}
+
+.calendar-header,
+.calendar-row {
+  display: grid;
+
+  grid-template-columns:
+    120px
+    80px
+    1fr
+    120px;
+
+  padding: 18px 20px;
+
+  align-items: center;
+}
+
+.calendar-header {
+  font-weight: bold;
+
+  border-bottom: 1px solid #1f2d3d;
+}
+
+.calendar-row {
+  border-bottom: 1px solid #1f2d3d;
+
+  transition: 0.2s;
+}
+
+.calendar-row:hover {
+  background: #132238;
+}
+
+.impact {
+  font-weight: bold;
+
+  text-transform: uppercase;
+}
+
+.high {
+  color: #ff5252;
+}
+
+.medium {
+  color: #ffd600;
+}
+
+.low {
+  color: #00e676;
+}

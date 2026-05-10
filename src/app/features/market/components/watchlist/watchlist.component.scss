@@ -1,0 +1,54 @@
+.watchlist {
+  background: #101826;
+
+  border: 1px solid #1f2d3d;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+}
+
+.watchlist-header,
+.watchlist-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr 1fr;
+
+  padding: 16px 20px;
+
+  align-items: center;
+}
+
+.watchlist-header {
+  background: #162233;
+
+  font-weight: bold;
+
+  border-bottom: 1px solid #1f2d3d;
+}
+
+.watchlist-row {
+  border-bottom: 1px solid #1f2d3d;
+
+  transition: 0.2s;
+}
+
+.watchlist-row:hover {
+  background: #132238;
+}
+
+.symbol {
+  font-weight: 600;
+}
+
+.variation {
+  font-weight: bold;
+}
+
+.positive {
+  color: #00e676;
+}
+
+.negative {
+  color: #ff5252;
+}

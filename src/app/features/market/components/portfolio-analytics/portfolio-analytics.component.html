@@ -1,0 +1,32 @@
+<div class="analytics-grid">
+  <div class="analytics-card">
+    <span class="title"> Patrimônio Total </span>
+
+    <h2>{{ patrimonio | currency: 'BRL' : 'symbol' : '1.2-2' }}</h2>
+  </div>
+
+  <div class="analytics-card">
+    <span class="title"> Lucro Acumulado </span>
+    <h2 class="positive">{{ lucroAcumulado | number: '1.2-2' }}%</h2>
+  </div>
+
+  <div class="analytics-card">
+    <span class="title"> Drawdown </span>
+    <h2 class="negative">{{ drawdown | number: '1.2-2' }}%</h2>
+  </div>
+</div>
+
+<div class="performance-panel">
+  <div class="panel-header">Performance Mensal</div>
+  <div class="bars">
+    <div class="bar-container" *ngFor="let item of performanceMensal">
+      <div
+        class="bar"
+        [class.positive]="item >= 0"
+        [class.negative]="item < 0"
+        [style.height.%]="Math.abs(item) * 12"
+      ></div>
+      <span> {{ item | number: '1.1-1' }}% </span>
+    </div>
+  </div>
+</div>

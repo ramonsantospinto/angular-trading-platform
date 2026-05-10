@@ -1,0 +1,79 @@
+.pulse-grid {
+  display: grid;
+
+  grid-template-columns: repeat(6, 1fr);
+
+  gap: 16px;
+}
+
+.pulse-card {
+  background: #101826;
+
+  border: 1px solid #1f2d3d;
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  transition: 0.2s;
+}
+
+.pulse-card:hover {
+  transform: translateY(-2px);
+
+  border-color: #294061;
+}
+
+.title {
+  color: #8fa3bf;
+
+  font-size: 14px;
+}
+
+.pulse-card h2 {
+  font-size: 28px;
+
+  font-weight: bold;
+}
+
+.variation {
+  font-weight: bold;
+}
+
+.positive {
+  color: #00e676;
+}
+
+.negative {
+  color: #ff5252;
+}
+
+// TABLET
+
+@media (max-width: 1200px) {
+  .pulse-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// MOBILE
+
+@media (max-width: 768px) {
+  .pulse-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pulse-card {
+    padding: 18px;
+  }
+
+  .pulse-card h2 {
+    font-size: 22px;
+  }
+}
